@@ -1,0 +1,21 @@
+version: 2
+ 
+models:
+  - name: dim_host_cleansed
+    description: "{{ doc('host_table') }}"
+    columns:
+      - name: host_id
+        datatype: varchar(255)
+        description: "{{ doc('host_id') }}"
+        constraints:
+          - type: primary_key
+        tests:
+          - not_null
+          - unique
+          - omkar_not_null
+ 
+      - name: host_name
+        datatype: varchar(255)
+        description: "{{ doc('host_name') }}"
+ 
+ 

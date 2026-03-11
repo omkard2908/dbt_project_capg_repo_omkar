@@ -1,0 +1,25 @@
+version: 2
+ 
+exposures: 
+  - name: omkar_dashboard_report
+    label: omkar_dashboard_report
+    type: dashboard
+    url: https://app.snowflake.com/us-east-1/cxc78432/#/dashboard_omkar-dIAC4SkLv
+    description: "this my new dashboard and I am really happy today"
+    depends_on: 
+      - ref('dim_host_cleansed')
+      - ref('dim_listings_cleansed')
+    owner: 
+      name: omkar_capg
+      email: omkar@gmail.com
+ 
+  - name: omkar_dashboard_report2
+    label: omkar_dashboard_report2
+    type: dashboard
+    url: https://www.facebook.com
+    description: "this my new dashboard and I am really happy today"
+    depends_on: 
+      - ref('dim_host_cleansed')
+    owner: 
+      name: omkar_capg
+      email: omkar@gmail.com
